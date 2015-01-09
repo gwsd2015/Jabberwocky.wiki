@@ -9,7 +9,6 @@
 ### Accomplished:
 
 
-q
 
 
 ### Commits:
