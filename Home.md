@@ -15,11 +15,11 @@ I manage this project via a google drive spread sheet. As new issues are added t
 
 # Project Status
 
-<iframe src="https://docs.google.com/spreadsheets/d/1-_sU0OG7mQS9vSmTC9fVwt8fpWozOpg_CEsTJhZHZRY/pubchart?oid=931196586&amp;format=interactive" style="width:500px; height:400px" frameborder="0" scrolling="no"></iframe>
+[Task Spread Graph](https://docs.google.com/spreadsheets/d/1-_sU0OG7mQS9vSmTC9fVwt8fpWozOpg_CEsTJhZHZRY/pubchart?oid=931196586&amp;format=interactive)
 
-This graph details the different types of tasks currently in scheduled. It updates frequently as new tasks, bugs, and features are added and removed.
+This graph details the different types of tasks currently scheduled. It updates frequently as new tasks, bugs, and features are added and removed.
 
-<iframe src="https://docs.google.com/spreadsheets/d/1-_sU0OG7mQS9vSmTC9fVwt8fpWozOpg_CEsTJhZHZRY/pubchart?oid=1346874107&amp;format=interactive" style="width:500px; height:400px" frameborder="0" scrolling="no"></iframe>
+[Task Progress Graph](https://docs.google.com/spreadsheets/d/1-_sU0OG7mQS9vSmTC9fVwt8fpWozOpg_CEsTJhZHZRY/pubchart?oid=1346874107&amp;format=interactive)
 
 This graph details the status of the Jabberwocky project. The projects elements are categorized into four statuses: Queued, Stalled, In Progress, Done. The meaning of the statuses can be found below:
 
