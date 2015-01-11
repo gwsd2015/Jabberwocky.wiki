@@ -17,7 +17,7 @@
 
 
 ### Commits:
-a1f55113c40074ea96cecdac5931b1ab762885e6  Merged Master with Compilation
+[Merged Master with Compilation](https://github.com/gwsd2015/Jabberwocky/commit/a1f55113c40074ea96cecdac5931b1ab762885e6)
 
 
 ### Files:
