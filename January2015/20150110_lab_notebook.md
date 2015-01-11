@@ -17,7 +17,7 @@
 
 
 ### Commits:
-None to Display
+a1f55113c40074ea96cecdac5931b1ab762885e6  Merged Master with Compilation
 
 
 ### Files:
@@ -27,15 +27,22 @@ coding-elements.ipynb
 ### Future To do:
 - [ ] Increase Complexity of worthiness algorithm.
 - [ ] Find a good library for AST Parsing
-
+- [ ] Read more about neural networks
+- [ ] Find a AST library
 
 
 ### Notes/Comments:
+###### Algorithmic Idea
 I think I am going to break code into segments based on functions and classes and then from there perform analysis. I think it might make it easier to analyze code efficiently.
 
+######Brainstorm
 While working on the worthiness algorithm, I thought of new features to add. I am going to try and add keyboard shortcuts for things like for loops, classes, while loops, if statements. When using the shortcut it automatically types each construct. It would make it easier to code and they directly correspond to items being analyzed in the algorithm.
 
+Can I use artificial neural networks to detect programming skills? Need to look more into this.
 
+
+######Misc Note
+I merged my semester 1 work into the master so I can start out fresh during Semester 2.
 
 
 ### Good Resources:
