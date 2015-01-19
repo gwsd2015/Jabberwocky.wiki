@@ -1,4 +1,4 @@
-# Lab Notebook January 14, 2015
+# Lab Notebook January 18, 2015
 
 
 ###Tasks:
